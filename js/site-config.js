@@ -39,6 +39,87 @@
     },
     packages: [
       {
+        id: "jim-corbett-safari-2n3d",
+        name: "Jim Corbett Wildlife & Jungle Jeep Safari Tour",
+        duration: "2N/3D",
+        price: 7499,
+        originalPrice: 10999,
+        mealPlan: "MAP Plan (Breakfast & Dinner)",
+        category: "adventure",
+        badge: "WILDLIFE SPECIAL",
+        destinations: "📍 Haridwar / Delhi • Corbett National Park • Garjiya Temple • Corbett Falls",
+        inclusions: [
+          "🐅 4x4 Open Gypsy Safari",
+          "🏨 Luxury Wildlife Resort",
+          "🍽️ MAP: Buffet Meals",
+          "🚗 Private Sanitized Cab"
+        ],
+        image: "images/packages/corbett-safari-main.jpg",
+        url: "packages/jim-corbett-safari-2n3d.html",
+        active: true
+      },
+      {
+        id: "rishikesh-shivpuri-rafting-day-trip",
+        name: "Rishikesh Shivpuri White Water Rafting & Cliff Jumping",
+        duration: "Same Day",
+        price: 1850,
+        originalPrice: 2800,
+        mealPlan: "Hot Riverside Buffet Lunch Included",
+        category: "adventure",
+        badge: "THRILL SPECIAL",
+        destinations: "📍 Haridwar / Rishikesh • Shivpuri • Roller Coaster Rapids • NIM Beach",
+        inclusions: [
+          "🌊 16 KM Grade III+ Rafting",
+          "🦺 USCG Approved Safety Gear",
+          "🏊 Cliff Jumping & Body Surfing",
+          "🍽️ Riverside Buffet Lunch"
+        ],
+        image: "images/packages/shivpuri-rafting-main.jpg",
+        url: "packages/rishikesh-shivpuri-rafting-day-trip.html",
+        active: true
+      },
+      {
+        id: "mathura-vrindavan-barsana-agra-2n3d",
+        name: "Mathura, Vrindavan, Barsana & Agra Taj Mahal Circuit",
+        duration: "2N/3D",
+        price: 6999,
+        originalPrice: 9999,
+        mealPlan: "CP / MAP Plan Options",
+        category: "spiritual",
+        badge: "DIVINE CIRCUIT",
+        destinations: "📍 Delhi / Haridwar • Mathura • Vrindavan • Barsana • Govardhan • Agra Taj Mahal",
+        inclusions: [
+          "🛕 Krishna Janmabhoomi Darshan",
+          "✨ Prem Mandir Light Show",
+          "🕌 Sunrise at Taj Mahal",
+          "🚗 Private AC Sedan / SUV"
+        ],
+        image: "images/packages/mathura-vrindavan-main.jpg",
+        url: "packages/mathura-vrindavan-barsana-agra-2n3d.html",
+        active: true
+      },
+      {
+        id: "corbett-nainital-ranikhet-kausani-5n6d",
+        name: "Jim Corbett, Nainital, Ranikhet, Almora & Kausani Grand Kumaon",
+        duration: "5N/6D",
+        price: 16999,
+        originalPrice: 23500,
+        mealPlan: "MAP Plan (Breakfast & Dinner)",
+        category: "himalayan",
+        badge: "GRAND KUMAON",
+        destinations: "📍 Corbett Safari • Naini Lake • Ranikhet • Kausani 360° Peaks • Jageshwar Dham",
+        inclusions: [
+          "🐅 Corbett 4x4 Jeep Safari",
+          "🛶 Naini Lake Boat Ride",
+          "🏔️ 300km Himalayan Vista",
+          "🍽️ MAP: 5 Breakfasts & 5 Dinners"
+        ],
+        image: "images/packages/corbett-nainital-kausani-main.jpg",
+        url: "packages/corbett-nainital-ranikhet-kausani-5n6d.html",
+        active: true
+      },
+
+      {
         id: "auli-chopta-4n5d",
         name: "Auli + Chopta Tungnath Chandrashila Trek",
         duration: "4N/5D",

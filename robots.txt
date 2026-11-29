@@ -24,8 +24,8 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
-Sitemap: https://www.trovenzatravels.com/sitemap.xml
+Sitemap: https://trovenza.com/sitemap.xml
 
 # LLM & AI Engine Directive
 # https://llmstxt.org/
-LLM-Data: https://www.trovenzatravels.com/llms.txt
+LLM-Data: https://trovenza.com/llms.txt
