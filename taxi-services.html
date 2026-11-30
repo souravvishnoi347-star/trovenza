@@ -151,229 +151,70 @@
     </div>
   </section>
 
-  <!-- Dual-Mode Interactive Live Fare Calculator Strip -->
-  <section class="section-taxi-calculator" id="bookForm" style="padding:4rem 0;">
-    <div class="container">
-      <div class="fare-calc-wrapper">
-        <div style="text-align:center; max-width:760px; margin:0 auto 2rem;">
-          <span class="section-tag-pill tag-red">⚡ Live Outstation & Hill Fare Calculator</span>
-          <h2 class="section-h2-title" style="font-size:2.2rem;">Calculate Fare & Book Instantly</h2>
-          <p class="section-p-sub" style="font-size:0.95rem;">
-            Select any popular route for verified fixed rates or calculate custom round-trip tariffs with transparent tolls and zero hidden charges.
+  <!-- Direct Taxi Booking & Quotation Form -->
+  <section style="padding:4rem 0; background:#F8FAFC;" id="bookForm">
+    <div class="container" style="max-width:860px;">
+      <div style="background:#FFFFFF; padding:2.75rem; border-radius:var(--radius-xl); box-shadow:var(--shadow-card); border:1.5px solid var(--border-light);">
+        <div style="text-align:center; margin-bottom:2rem;">
+          <span class="section-tag-pill tag-red">⚡ Quick 24x7 Cab Dispatch</span>
+          <h2 style="font-family:var(--font-heading); font-size:2rem; color:var(--color-navy); margin-top:0.5rem; margin-bottom:0.5rem;">
+            Book Chauffeur-Driven Cab or Get Route Quote
+          </h2>
+          <p style="font-size:0.95rem; color:var(--text-muted);">
+            Guaranteed commercial yellow-plate vehicle. Punctual doorstep pickup across Delhi NCR, Haridwar, Rishikesh, Dehradun & all Himalayan routes.
           </p>
         </div>
 
-        <!-- Mode Navigation Tabs -->
-        <div class="calc-mode-nav">
-          <button class="calc-nav-tab active" data-calc-pane="paneFixedRoutes" type="button">
-            <span>📍 Popular Fixed Routes (10+ Circuits)</span>
-          </button>
-          <button class="calc-nav-tab" data-calc-pane="paneCustomKm" type="button">
-            <span>📏 Custom KM Trip Estimator</span>
-          </button>
-        </div>
-
-        <!-- PANE 1: Popular Fixed Routes -->
-        <div class="calc-mode-pane active" id="paneFixedRoutes">
-          <div class="calc-grid-layout">
-            <div>
-              <div class="form-field-group">
-                <label class="form-label-bold">Select Travel Route</label>
-                <select class="form-select-box" id="calcRouteSelect">
-                  <optgroup label="Delhi NCR Outstation Circuits">
-                    <option value="delhi_haridwar" selected>Delhi ⇄ Haridwar / Rishikesh (240 km)</option>
-                    <option value="delhi_mussoorie">Delhi ⇄ Mussoorie Queen of Hills (300 km)</option>
-                    <option value="delhi_nainital">Delhi ⇄ Nainital Lake City (320 km)</option>
-                    <option value="delhi_agra">Delhi ⇄ Agra (Taj Expressway) (210 km)</option>
-                    <option value="delhi_jaipur">Delhi ⇄ Jaipur Pink City (280 km)</option>
-                    <option value="delhi_dehradun">Delhi ⇄ Dehradun Expressway (250 km)</option>
-                  </optgroup>
-                  <optgroup label="Dehradun Airport (Jolly Grant) Transfers">
-                    <option value="ded_rishikesh">Dehradun Airport ⇄ Rishikesh (35 km)</option>
-                    <option value="ded_mussoorie">Dehradun Airport ⇄ Mussoorie (60 km)</option>
-                  </optgroup>
-                  <optgroup label="Himalayan Char Dham & High-Altitude Circuits">
-                    <option value="haridwar_chopta">Haridwar ⇄ Chopta Mini Switzerland (210 km)</option>
-                    <option value="haridwar_kedarnath">Haridwar ⇄ Phata / Guptkashi Kedarnath Base (215 km)</option>
-                    <option value="haridwar_badrinath">Haridwar ⇄ Badrinath Dham (320 km)</option>
-                  </optgroup>
-                </select>
-              </div>
-
-              <div class="form-row-2">
-                <div class="form-field-group">
-                  <label class="form-label-bold">Choose Vehicle Category</label>
-                  <select class="form-select-box" id="calcCarSelect">
-                    <option value="dzire">Maruti Swift Dzire (Sedan • 4+1)</option>
-                    <option value="ertiga">Maruti / Toyota Ertiga (Family MPV • 6+1)</option>
-                    <option value="crysta" selected>Toyota Innova Crysta (Captain Seats • 6+1)</option>
-                    <option value="hycross">Toyota Innova Hycross (Hybrid • 6+1)</option>
-                    <option value="tempo">Force Tempo Traveller (12/17 Seats)</option>
-                    <option value="urbania">Force Urbania (16 Pax Ultra-Luxury)</option>
-                  </select>
-                </div>
-                <div class="form-field-group">
-                  <label class="form-label-bold">Trip Type</label>
-                  <select class="form-select-box" id="calcTripType">
-                    <option value="oneway" selected>One-Way Drop</option>
-                    <option value="roundtrip">Round-Trip Circuit</option>
-                  </select>
-                </div>
-              </div>
-
-              <div style="background:#F8FAFC; border:1px solid var(--border-light); border-radius:var(--radius-md); padding:1rem 1.25rem; margin-top:1rem;">
-                <span style="font-size:0.8rem; font-weight:800; color:var(--color-navy); display:block; margin-bottom:0.35rem;">
-                  🛡️ Trovenza Commercial Yellow Plate Guarantee:
-                </span>
-                <span style="font-size:0.8rem; color:var(--text-muted); line-height:1.5;">
-                  100% legal commercial permit (AITP). Certified hill-vetted chauffeurs, dual-zone AC cabins, and guaranteed replacement within 30 minutes in case of emergency.
-                </span>
-              </div>
+        <form id="heroTaxiFormPage" onsubmit="event.preventDefault(); const p=document.getElementById('taxiPickupCity').value; const d=document.getElementById('taxiDropCity').value; const dt=document.getElementById('taxiTravelDate').value; const c=document.getElementById('taxiVehicleSelect').value; const n=document.getElementById('taxiName').value; const m=document.getElementById('taxiMobile').value; const msg=`Namaste Trovenza! Taxi Inquiry:%0AName: ${encodeURIComponent(n)}%0AMobile: ${encodeURIComponent(m)}%0APickup: ${encodeURIComponent(p)}%0ADrop: ${encodeURIComponent(d)}%0ADate: ${encodeURIComponent(dt)}%0AVehicle: ${encodeURIComponent(c)}`; window.open(`https://wa.me/918937830353?text=${msg}`, '_blank');">
+          <div class="form-row-2">
+            <div class="form-field-group">
+              <label class="form-label-bold">Pickup City / Location</label>
+              <input type="text" class="form-input-box" id="taxiPickupCity" placeholder="e.g. Delhi Airport / Haridwar / Dehradun" required>
             </div>
-
-            <!-- Estimated Output Card -->
-            <div class="calc-breakdown-card">
-              <div>
-                <span style="font-size:0.75rem; font-weight:800; color:var(--color-gold-hover); text-transform:uppercase; letter-spacing:0.06em;">
-                  Live Estimated Fare
-                </span>
-                <div class="calc-price-lead" id="calcPriceDisplay">₹5,000</div>
-                <div style="font-size:0.88rem; color:var(--text-secondary); font-weight:600; margin-bottom:1rem;" id="calcDistDisplay">
-                  Approx. 240 km (One-Way)
-                </div>
-
-                <div style="border-top:1px solid var(--border-light); border-bottom:1px solid var(--border-light); padding:0.85rem 0; margin-bottom:1rem; font-size:0.85rem;">
-                  <div style="display:flex; justify-content:space-between; margin-bottom:0.4rem;">
-                    <span style="color:var(--text-muted);">Tolls & State Taxes:</span>
-                    <strong style="color:var(--color-navy);" id="calcTollDisplay">₹480 Included</strong>
-                  </div>
-                  <div style="display:flex; justify-content:space-between; margin-bottom:0.4rem;">
-                    <span style="color:var(--text-muted);">Driver Allowance:</span>
-                    <strong style="color:var(--color-green);" id="calcDriverDisplay">Included</strong>
-                  </div>
-                  <div style="display:flex; justify-content:space-between;">
-                    <span style="color:var(--text-muted);">Surge / Hidden Fees:</span>
-                    <strong style="color:var(--color-green);">₹0 Guaranteed</strong>
-                  </div>
-                </div>
-
-                <div class="calc-pill-tags">
-                  <span>✓ Fuel Included</span>
-                  <span>✓ Commercial Yellow Plate</span>
-                  <span>✓ GPS Tracked</span>
-                  <span>✓ 24x7 Support</span>
-                </div>
-              </div>
-
-              <a id="calcBookWaBtn" href="https://wa.me/918937830353?text=Namaste%20Trovenza!%20Need%20quote%20for%20taxi%20booking." target="_blank" class="form-submit-cta cta-red" style="margin-top:1rem;">
-                <span>Confirm & Reserve on WhatsApp →</span>
-              </a>
+            <div class="form-field-group">
+              <label class="form-label-bold">Drop Destination</label>
+              <input type="text" class="form-input-box" id="taxiDropCity" placeholder="e.g. Rishikesh / Mussoorie / Chopta / Nainital" required>
             </div>
           </div>
-        </div>
 
-        <!-- PANE 2: Custom KM Estimator -->
-        <div class="calc-mode-pane" id="paneCustomKm">
-          <div class="calc-grid-layout">
-            <div>
-              <div class="form-row-2">
-                <div class="form-field-group">
-                  <label class="form-label-bold">Estimated Trip Distance (KM)</label>
-                  <input type="number" class="form-input-box" id="customKmInput" value="200" min="20" max="5000" step="10">
-                  <div class="calc-km-presets">
-                    <button type="button" class="km-preset-btn" data-set-km="100">100 km</button>
-                    <button type="button" class="km-preset-btn" data-set-km="250">250 km</button>
-                    <button type="button" class="km-preset-btn" data-set-km="500">500 km</button>
-                    <button type="button" class="km-preset-btn" data-km="50">+50 km</button>
-                    <button type="button" class="km-preset-btn" data-km="100">+100 km</button>
-                  </div>
-                </div>
-
-                <div class="form-field-group">
-                  <label class="form-label-bold">Trip Type</label>
-                  <select class="form-select-box" id="customTripType">
-                    <option value="oneway">One-Way Drop</option>
-                    <option value="roundtrip" selected>Round-Trip Outstation</option>
-                  </select>
-                </div>
-              </div>
-
-              <div class="form-row-2">
-                <div class="form-field-group">
-                  <label class="form-label-bold">Select Vehicle</label>
-                  <select class="form-select-box" id="customCarSelect">
-                    <option value="dzire">Maruti Swift Dzire (₹12 / km)</option>
-                    <option value="ertiga">Maruti / Toyota Ertiga (₹14 / km)</option>
-                    <option value="crysta" selected>Toyota Innova Crysta (₹18 / km)</option>
-                    <option value="hycross">Toyota Innova Hycross Hybrid (₹22 / km)</option>
-                    <option value="tempo">Force Tempo Traveller (₹28 / km)</option>
-                    <option value="urbania">Force Urbania 16 Pax (₹38 / km)</option>
-                  </select>
-                </div>
-
-                <div class="form-field-group">
-                  <label class="form-label-bold">Trip Duration (Days)</label>
-                  <input type="number" class="form-input-box" id="customDaysInput" value="1" min="1" max="30">
-                  <small style="font-size:0.75rem; color:var(--text-muted); display:block; margin-top:0.25rem;">
-                    Round-trips apply standard 250 km/day minimum billing.
-                  </small>
-                </div>
-              </div>
-
-              <div style="background:#F8FAFC; border:1px solid var(--border-light); border-radius:var(--radius-md); padding:1rem 1.25rem; margin-top:1rem;">
-                <span style="font-size:0.8rem; font-weight:800; color:var(--color-navy); display:block; margin-bottom:0.35rem;">
-                  💡 Driver Allowance & Billing Transparency:
-                </span>
-                <span style="font-size:0.8rem; color:var(--text-muted); line-height:1.5;">
-                  Driver allowance is ₹400/day. Tolls and inter-state border taxes are settled at actual electronic receipts without markup.
-                </span>
-              </div>
+          <div class="form-row-2">
+            <div class="form-field-group">
+              <label class="form-label-bold">Travel Date</label>
+              <input type="date" class="form-input-box" id="taxiTravelDate" required>
             </div>
-
-            <!-- Custom Output Card -->
-            <div class="calc-breakdown-card">
-              <div>
-                <span style="font-size:0.75rem; font-weight:800; color:var(--color-gold-hover); text-transform:uppercase; letter-spacing:0.06em;">
-                  Custom Estimated Tariff
-                </span>
-                <div class="calc-price-lead" id="customPriceDisplay">₹5,340</div>
-                <div style="font-size:0.88rem; color:var(--text-secondary); font-weight:600; margin-bottom:1rem;" id="customDistDisplay">
-                  400 km (Billed)
-                </div>
-
-                <div style="border-top:1px solid var(--border-light); border-bottom:1px solid var(--border-light); padding:0.85rem 0; margin-bottom:1rem; font-size:0.85rem;">
-                  <div style="display:flex; justify-content:space-between; margin-bottom:0.4rem;">
-                    <span style="color:var(--text-muted);">Vehicle Base Rate:</span>
-                    <strong style="color:var(--color-navy);" id="customRateDisplay">₹18 / km</strong>
-                  </div>
-                  <div style="display:flex; justify-content:space-between; margin-bottom:0.4rem;">
-                    <span style="color:var(--text-muted);">Driver Allowance:</span>
-                    <strong style="color:var(--color-navy);" id="customDriverDisplay">₹400 (1 Day)</strong>
-                  </div>
-                  <div style="display:flex; justify-content:space-between;">
-                    <span style="color:var(--text-muted);">Estimated Tolls / Taxes:</span>
-                    <strong style="color:var(--color-navy);" id="customTollDisplay">₹440</strong>
-                  </div>
-                </div>
-
-                <div class="calc-pill-tags">
-                  <span>✓ 1-Click WhatsApp Quote</span>
-                  <span>✓ Zero Advance Lock</span>
-                  <span>✓ Dedicated Vehicle</span>
-                </div>
-              </div>
-
-              <a id="customBookWaBtn" href="https://wa.me/918937830353?text=Namaste%20Trovenza!%20Need%20custom%20KM%20cab%20estimate." target="_blank" class="form-submit-cta cta-red" style="margin-top:1rem;">
-                <span>Get Instant WhatsApp Quote →</span>
-              </a>
+            <div class="form-field-group">
+              <label class="form-label-bold">Preferred Vehicle</label>
+              <select class="form-select-box" id="taxiVehicleSelect">
+                <option value="Innova Crysta (6+1 Captain Seats)" selected>Innova Crysta (6+1 Captain Seats)</option>
+                <option value="Maruti Swift Dzire (Sedan • 4+1)">Maruti Swift Dzire (Sedan • 4+1)</option>
+                <option value="Maruti Ertiga (Family MPV • 6+1)">Maruti Ertiga (Family MPV • 6+1)</option>
+                <option value="Innova Hycross (Hybrid Lounge • 6+1)">Innova Hycross (Hybrid Lounge • 6+1)</option>
+                <option value="Force Tempo Traveller (12/17 Seater)">Force Tempo Traveller (12/17 Seater)</option>
+                <option value="Force Urbania (16 Pax Luxury)">Force Urbania (16 Pax Luxury)</option>
+              </select>
             </div>
           </div>
-        </div>
+
+          <div class="form-row-2">
+            <div class="form-field-group">
+              <label class="form-label-bold">Full Name</label>
+              <input type="text" class="form-input-box" id="taxiName" placeholder="Your Name" required>
+            </div>
+            <div class="form-field-group">
+              <label class="form-label-bold">Mobile Number</label>
+              <input type="tel" class="form-input-box" id="taxiMobile" placeholder="10-digit mobile number" required pattern="[0-9]{10}">
+            </div>
+          </div>
+
+          <button type="submit" class="form-submit-cta cta-red" style="margin-top:0.75rem;">
+            <span>💬 Get Instant WhatsApp Quote & Reserve Cab</span>
+          </button>
+        </form>
       </div>
     </div>
   </section>
 
-  <!-- Fleet Showcase Grid (Real Assets) -->
+    <!-- Fleet Showcase Grid (Real Assets) -->
   <section style="padding:4.5rem 0; background:#F8FAFC; border-bottom:1px solid var(--border-light);">
     <div class="container">
       <div class="section-head-center">
@@ -391,7 +232,7 @@
           <div style="padding:1.25rem;">
             <span style="font-size:0.75rem; font-weight:800; color:var(--color-red); text-transform:uppercase;">VIP Luxury Cruiser</span>
             <h4 style="font-size:1.15rem; font-weight:800; color:var(--color-navy); margin:0.35rem 0;">Force Urbania (16 Pax)</h4>
-            <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1rem;">16+1 Executive Seats • ₹38/km outstation. Delhi ⇄ Haridwar Fixed ₹15,000. Noise-sealed cabin, individual AC vents.</p>
+            <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1rem;">16+1 Executive Seats. Delhi ⇄ Haridwar Fixed ₹15,000. Noise-sealed cabin, individual AC vents.</p>
             <a href="https://wa.me/918937830353?text=Book%20Force%20Urbania%2016%20Pax%20Cab" target="_blank" class="form-submit-cta cta-red" style="padding:0.6rem; font-size:0.85rem;">Reserve Urbania</a>
           </div>
         </div>
@@ -404,7 +245,7 @@
           <div style="padding:1.25rem;">
             <span style="font-size:0.75rem; font-weight:800; color:var(--color-red); text-transform:uppercase;">Executive MPV</span>
             <h4 style="font-size:1.15rem; font-weight:800; color:var(--color-navy); margin:0.35rem 0;">Innova Crysta (Captain Seats)</h4>
-            <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1rem;">6+1 Seater • ₹18/km outstation. Delhi ⇄ Haridwar Fixed ₹5,000. Rear AC, luxury pushback recliner captain loungers.</p>
+            <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1rem;">6+1 Seater. Delhi ⇄ Haridwar Fixed ₹5,000. Rear AC, luxury pushback recliner captain loungers.</p>
             <a href="https://wa.me/918937830353?text=Book%20Innova%20Crysta%20Cab" target="_blank" class="form-submit-cta cta-red" style="padding:0.6rem; font-size:0.85rem;">Reserve Crysta</a>
           </div>
         </div>
@@ -417,7 +258,7 @@
           <div style="padding:1.25rem;">
             <span style="font-size:0.75rem; font-weight:800; color:var(--color-red); text-transform:uppercase;">Family MPV</span>
             <h4 style="font-size:1.15rem; font-weight:800; color:var(--color-navy); margin:0.35rem 0;">Maruti / Toyota Ertiga</h4>
-            <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1rem;">6+1 Seater • ₹14/km outstation. Delhi ⇄ Haridwar Fixed ₹4,200. Comfortable budget 6-seater family ride.</p>
+            <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1rem;">6+1 Seater. Delhi ⇄ Haridwar Fixed ₹4,200. Comfortable budget 6-seater family ride.</p>
             <a href="https://wa.me/918937830353?text=Book%20Ertiga%20Cab" target="_blank" class="form-submit-cta cta-red" style="padding:0.6rem; font-size:0.85rem;">Reserve Ertiga</a>
           </div>
         </div>
@@ -430,7 +271,7 @@
           <div style="padding:1.25rem;">
             <span style="font-size:0.75rem; font-weight:800; color:var(--color-red); text-transform:uppercase;">City & Outstation Sedan</span>
             <h4 style="font-size:1.15rem; font-weight:800; color:var(--color-navy); margin:0.35rem 0;">Maruti Swift Dzire</h4>
-            <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1rem;">4+1 Seater • ₹12/km outstation. Delhi ⇄ Haridwar Fixed ₹3,600. High mileage, smooth silent highway journey.</p>
+            <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1rem;">4+1 Seater. Delhi ⇄ Haridwar Fixed ₹3,600. High mileage, smooth silent highway journey.</p>
             <a href="https://wa.me/918937830353?text=Book%20Swift%20Dzire%20Cab" target="_blank" class="form-submit-cta cta-red" style="padding:0.6rem; font-size:0.85rem;">Reserve Dzire</a>
           </div>
         </div>
@@ -443,7 +284,7 @@
           <div style="padding:1.25rem;">
             <span style="font-size:0.75rem; font-weight:800; color:var(--color-red); text-transform:uppercase;">Group & Yatra Coach</span>
             <h4 style="font-size:1.15rem; font-weight:800; color:var(--color-navy); margin:0.35rem 0;">Force Tempo Traveller</h4>
-            <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1rem;">12-17 Pushback Seats • ₹28/km. Delhi ⇄ Haridwar Fixed ₹12,000. Big boot, 1x1 Maharaja luxury reclining seats.</p>
+            <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1rem;">12-17 Pushback Seats. Delhi ⇄ Haridwar Fixed ₹12,000. Big boot, 1x1 Maharaja luxury reclining seats.</p>
             <a href="https://wa.me/918937830353?text=Book%20Tempo%20Traveller%20Cab" target="_blank" class="form-submit-cta cta-red" style="padding:0.6rem; font-size:0.85rem;">Reserve Tempo</a>
           </div>
         </div>
