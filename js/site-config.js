@@ -677,7 +677,7 @@
         if (window.vehicleData[veh]) {
           window.vehicleData[veh].delhiHaridwarFixed = config.fares.delhiHaridwar[veh];
           window.vehicleData[veh].rateNum = config.fares.perKm[veh];
-          window.vehicleData[veh].ratePerKm = '₹' + config.fares.perKm[veh] + ' / km';
+          window.vehicleData[veh].ratePerKm = 'All-Inclusive Custom Quote';
         }
       });
     }

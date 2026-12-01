@@ -277,11 +277,11 @@ document.addEventListener('DOMContentLoaded', () => {
       if (vehicleData.tempo && liveConfig.fares.delhiHaridwar?.tempo) vehicleData.tempo.delhiHaridwarFixed = liveConfig.fares.delhiHaridwar.tempo;
       if (vehicleData.urbania && liveConfig.fares.delhiHaridwar?.urbania) vehicleData.urbania.delhiHaridwarFixed = liveConfig.fares.delhiHaridwar.urbania;
 
-      if (vehicleData.dzire && liveConfig.fares.perKm?.dzire) { vehicleData.dzire.rateNum = liveConfig.fares.perKm.dzire; vehicleData.dzire.ratePerKm = '₹' + liveConfig.fares.perKm.dzire + ' / km'; }
-      if (vehicleData.ertiga && liveConfig.fares.perKm?.ertiga) { vehicleData.ertiga.rateNum = liveConfig.fares.perKm.ertiga; vehicleData.ertiga.ratePerKm = '₹' + liveConfig.fares.perKm.ertiga + ' / km'; }
-      if (vehicleData.crysta && liveConfig.fares.perKm?.crysta) { vehicleData.crysta.rateNum = liveConfig.fares.perKm.crysta; vehicleData.crysta.ratePerKm = '₹' + liveConfig.fares.perKm.crysta + ' / km'; }
-      if (vehicleData.tempo && liveConfig.fares.perKm?.tempo) { vehicleData.tempo.rateNum = liveConfig.fares.perKm.tempo; vehicleData.tempo.ratePerKm = '₹' + liveConfig.fares.perKm.tempo + ' / km'; }
-      if (vehicleData.urbania && liveConfig.fares.perKm?.urbania) { vehicleData.urbania.rateNum = liveConfig.fares.perKm.urbania; vehicleData.urbania.ratePerKm = '₹' + liveConfig.fares.perKm.urbania + ' / km'; }
+      if (vehicleData.dzire && liveConfig.fares.perKm?.dzire) { vehicleData.dzire.rateNum = liveConfig.fares.perKm.dzire; vehicleData.dzire.ratePerKm = 'All-Inclusive Custom Quote'; }
+      if (vehicleData.ertiga && liveConfig.fares.perKm?.ertiga) { vehicleData.ertiga.rateNum = liveConfig.fares.perKm.ertiga; vehicleData.ertiga.ratePerKm = 'All-Inclusive Custom Quote'; }
+      if (vehicleData.crysta && liveConfig.fares.perKm?.crysta) { vehicleData.crysta.rateNum = liveConfig.fares.perKm.crysta; vehicleData.crysta.ratePerKm = 'All-Inclusive Custom Quote'; }
+      if (vehicleData.tempo && liveConfig.fares.perKm?.tempo) { vehicleData.tempo.rateNum = liveConfig.fares.perKm.tempo; vehicleData.tempo.ratePerKm = 'All-Inclusive Custom Quote'; }
+      if (vehicleData.urbania && liveConfig.fares.perKm?.urbania) { vehicleData.urbania.rateNum = liveConfig.fares.perKm.urbania; vehicleData.urbania.ratePerKm = 'All-Inclusive Custom Quote'; }
 
       if (popularRoutes.delhi_haridwar && liveConfig.fares.delhiHaridwar) {
         popularRoutes.delhi_haridwar.fixed = {
