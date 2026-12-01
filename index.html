@@ -178,10 +178,18 @@
   <!-- =========================================================================
        MAIN WHITE SITE NAVIGATION (SOTC / PREMIER TRAVEL BRAND)
        ========================================================================= -->
-    <!-- 2027 Char Dham Scarcity & Peak Season Advisory -->
-  <div style="background:linear-gradient(90deg, #92400E 0%, #D97706 50%, #B45309 100%); color:#FFFFFF; padding:0.55rem 1rem; text-align:center; font-size:0.84rem; font-weight:700; display:flex; align-items:center; justify-content:center; gap:0.5rem; border-bottom:1px solid rgba(255,255,255,0.2);">
-    <span>🔥 <strong>2027 Yatra Season Advisory:</strong> Advance Booking Open for May & June Opening Peak Dates! Limited commercial yellow-plate vehicle permits remaining.</span>
-    <a href="#paneYatra" onclick="document.querySelector('[data-pane=\'paneYatra\']')?.click();" style="background:#FFFFFF; color:#92400E; padding:0.2rem 0.65rem; border-radius:4px; font-size:0.76rem; text-decoration:none; font-weight:800; white-space:nowrap;">Reserve May 2027 Slots →</a>
+  <!-- 2027 Char Dham Scarcity & Peak Season Advisory (Continuous Single-Line Ticker) -->
+  <div class="yatra-advisory-bar">
+    <div class="yatra-ticker-track">
+      <div class="yatra-ticker-item">
+        <span>🔥 <strong>2027 Yatra Season Advisory:</strong> Advance Booking Open for May &amp; June Opening Peak Dates! Limited commercial yellow-plate vehicle permits remaining.</span>
+        <a href="#paneYatra" onclick="document.querySelector('[data-pane=\'paneYatra\']')?.click();" class="yatra-ticker-cta">Reserve May 2027 Slots →</a>
+      </div>
+      <div class="yatra-ticker-item" aria-hidden="true">
+        <span>🔥 <strong>2027 Yatra Season Advisory:</strong> Advance Booking Open for May &amp; June Opening Peak Dates! Limited commercial yellow-plate vehicle permits remaining.</span>
+        <a href="#paneYatra" onclick="document.querySelector('[data-pane=\'paneYatra\']')?.click();" class="yatra-ticker-cta" tabindex="-1">Reserve May 2027 Slots →</a>
+      </div>
+    </div>
   </div>
 
   <header class="site-main-header">

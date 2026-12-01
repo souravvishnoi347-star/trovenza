@@ -173,6 +173,73 @@ button, input, select, textarea {
   box-shadow: 0 0 6px rgba(22, 163, 74, 0.6);
 }
 
+/* Continuous Single-Line Yatra Advisory Ticker */
+.yatra-advisory-bar {
+  background: linear-gradient(90deg, #92400E 0%, #D97706 50%, #B45309 100%);
+  color: #FFFFFF;
+  padding: 0.48rem 0;
+  font-size: 0.84rem;
+  font-weight: 700;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+  position: relative;
+}
+
+.yatra-ticker-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: yatraTickerScroll 24s linear infinite;
+}
+
+.yatra-advisory-bar:hover .yatra-ticker-track,
+.yatra-advisory-bar:active .yatra-ticker-track {
+  animation-play-state: paused;
+}
+
+.yatra-ticker-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-right: 3.5rem;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.yatra-ticker-cta {
+  background: #FFFFFF;
+  color: #92400E;
+  padding: 0.18rem 0.65rem;
+  border-radius: 4px;
+  font-size: 0.76rem;
+  text-decoration: none;
+  font-weight: 800;
+  white-space: nowrap;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+@keyframes yatraTickerScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 768px) {
+  .yatra-advisory-bar {
+    font-size: 0.78rem;
+    padding: 0.42rem 0;
+  }
+  .yatra-ticker-track {
+    animation-duration: 18s;
+  }
+}
+
 /* ==========================================================================
    MAIN WHITE NAVIGATION
    ========================================================================== */
