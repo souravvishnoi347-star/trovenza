@@ -281,13 +281,13 @@
       },
       {
         id: "chardham-yatra-2026",
-        name: "Char Dham Yatra 2026 (Yamunotri • Gangotri • Kedarnath • Badrinath)",
+        name: "Char Dham Yatra 2027 (Yamunotri • Gangotri • Kedarnath • Badrinath)",
         duration: "9N/10D",
         price: 28500,
         originalPrice: 34000,
         mealPlan: "MAP Plan (Pure Satvik Meals)",
         category: "spiritual",
-        badge: "CHAR DHAM 2026",
+        badge: "CHAR DHAM 2027",
         destinations: "📍 Haridwar • Yamunotri • Gangotri • Kedarnath • Badrinath",
         inclusions: [
           "🏨 4-Star Mountain Stays",

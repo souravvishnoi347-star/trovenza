@@ -32,7 +32,7 @@
         <button type="button" class="wa-opt-btn" data-intent="Kedarnath VIP Helicopter Charter">
           🚁 Kedarnath Heli & VIP Darshan (2N/3D)
         </button>
-        <button type="button" class="wa-opt-btn" data-intent="Char Dham Yatra 2026 Package">
+        <button type="button" class="wa-opt-btn" data-intent="Char Dham Yatra 2027 Package">
           🛕 Char Dham Yatra Complete Circuit (9N/10D)
         </button>
         <button type="button" class="wa-opt-btn" data-intent="Haridwar to Delhi Cab / Outstation Taxi">

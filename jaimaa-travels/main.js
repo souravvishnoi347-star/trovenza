@@ -477,7 +477,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
       }
 
-      const msg = `Namaste Trovenza! 🕉️ 2026 Char Dham Registration Inquiry:%0A` +
+      const msg = `Namaste Trovenza! 🕉️ 2027 Char Dham Registration Inquiry:%0A` +
         `• Selected Circuit: ${circuit}%0A` +
         `• Number of Pilgrims: ${guests}%0A` +
         `• Month: ${month}%0A` +
