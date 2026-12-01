@@ -455,7 +455,7 @@
       flex-direction: column;
       gap: 1.25rem;
     }
-    .itinerary-item {
+    .itinerary-item, .itinerary-day-box {
       border: 1px solid var(--border-light);
       border-radius: var(--radius-md);
       background: #FFFFFF;
@@ -463,6 +463,9 @@
       position: relative;
       border-left: 4px solid var(--color-gold);
       box-shadow: var(--shadow-sm);
+    }
+    .itinerary-day-box {
+      margin-bottom: 1.25rem;
     }
     .itinerary-header {
       display: flex;
